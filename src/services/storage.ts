@@ -310,7 +310,7 @@ interface ExportEnvelope {
 
 export function exportStateToJson(state: AppState): string {
   const envelope: ExportEnvelope = {
-    app: 'aurora-newtab',
+    app: 'hajimi-tab',
     version: CURRENT_STATE_VERSION,
     exportedAt: new Date().toISOString(),
     data: state,
@@ -329,7 +329,9 @@ export function parseAndValidateImportJson(
 
     const record = parsed as Record<string, unknown>;
     const candidate =
-      record.app === 'aurora-newtab' && record.data && typeof record.data === 'object'
+      (record.app === 'hajimi-tab' || record.app === 'aurora-newtab') &&
+      record.data &&
+      typeof record.data === 'object'
         ? (record.data as Record<string, unknown>)
         : record;
 

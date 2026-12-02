@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Aurora Tab - 极简本地新标签页",
-  "short_name": "Aurora Tab",
+  "name": "Hajimi Tab 便携轻量书签管理器",
+  "short_name": "Hajimi Tab",
   "version": "1.0.0",
-  "description": "高颜值、极速启动、100%本地运行的极简毛玻璃新标签页与书签管理器。无云端、无追踪、完全断网可用。",
+  "description": "便携、轻量、高颜值、100%本地运行的 Chrome/Edge 新标签页与书签管理器。无云端、无追踪、完全断网可用。",
   "chrome_url_overrides": {
     "newtab": "index.html"
   },

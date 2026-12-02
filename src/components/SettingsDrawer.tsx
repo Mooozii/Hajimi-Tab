@@ -215,7 +215,7 @@ export function SettingsDrawer({
     const a = document.createElement('a');
     const dateStr = new Date().toISOString().slice(0, 10);
     a.href = url;
-    a.download = `aurora-newtab-backup-${dateStr}.json`;
+    a.download = `hajimi-tab-backup-${dateStr}.json`;
     a.click();
     URL.revokeObjectURL(url);
     onNotify('JSON 配置已导出', 'success');
