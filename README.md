@@ -27,7 +27,7 @@
 **Hajimi Tab 便携轻量书签管理器** 是一款参考 Infinity New Tab Pro 交互习惯打造的本地新标签页扩展——**彻底砍掉云端账号、广告弹窗、数据追踪与一切冗余权限**，只保留干净高效的启动页与书签管理体验。
 
 - **极致轻量，秒开无闪烁**
-  - 成品扩展包仅约 **156 KB**，零后台常驻进程（无 Background Service Worker），打开新标签页几乎不占额外内存。
+  - 成品扩展包仅约 **158 KB**，零后台常驻进程（无 Background Service Worker），打开新标签页几乎不占额外内存。
   - 采用符合 MV3 CSP 的首帧底色与缩略图预加载机制，新建标签页瞬间**零白屏闪烁**。
 - **绿色便携，换机即走**
   - 无需注册或登录任何账号，**100% 数据存放在本地**（配置与图标在 `chrome.storage.local`，高清壁纸在 `IndexedDB`），完全断网也能正常使用。
@@ -57,7 +57,7 @@
 
 ### 快速安装（推荐直接下载成品包）
 
-1. 前往本仓库右侧 [**Releases**](../../releases) 页面，下载最新版本的 **`hajimi-tab-v1.0.0.zip`**（无需下载 `Source code`）。
+1. 前往本仓库右侧 [**Releases**](../../releases) 页面，下载最新版本的 **`hajimi-tab-v1.0.1.zip`**（无需下载 `Source code`）。
 2. 将压缩包解压到一个固定文件夹（之后不要删除该文件夹）。
 3. 打开 Chrome `chrome://extensions` 或 Edge `edge://extensions`，开启右上角 **开发者模式**。
 4. 点击 **加载已解压的扩展程序**，选择刚才解压出来的文件夹即可使用。
@@ -89,7 +89,7 @@ npm run build  # 编译生成 dist/ 目录
 **Hajimi Tab** is a local-first Chrome / Edge New Tab extension & portable bookmark manager inspired by the clean workflow of Infinity New Tab Pro—stripped of cloud accounts, ads, telemetry, and unnecessary permissions.
 
 - **Ultra-Lightweight & Instant Startup**
-  - The packaged extension is only **~156 KB** with zero background service workers, keeping memory usage minimal.
+  - The packaged extension is only **~158 KB** with zero background service workers, keeping memory usage minimal.
   - Uses an MV3 CSP-compliant synchronous boot preload (`preload.js` + `preload.css`) so new tabs open instantly with **zero white-screen flash**.
 - **Portable & 100% Offline-Ready**
   - No sign-up, no cloud sync, no network dependency—works completely offline. Shortcuts and layout settings live in `chrome.storage.local`, while HD custom wallpapers are stored in local `IndexedDB`.
@@ -115,7 +115,7 @@ npm run build  # 编译生成 dist/ 目录
 
 ### Installation (Pre-built Release)
 
-1. Go to [**Releases**](../../releases) and download **`hajimi-tab-v1.0.0.zip`** (no need to download `Source code`).
+1. Go to [**Releases**](../../releases) and download **`hajimi-tab-v1.0.1.zip`** (no need to download `Source code`).
 2. Extract the ZIP archive into a permanent folder on your computer.
 3. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
 4. Click **Load unpacked** and select the extracted folder.
