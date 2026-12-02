@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Aurora Tab - 极简本地新标签页",
+  "short_name": "Aurora Tab",
+  "version": "1.0.0",
+  "description": "高颜值、极速启动、100%本地运行的极简毛玻璃新标签页与书签管理器。无云端、无追踪、完全断网可用。",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage",
+    "favicon",
+    "bookmarks"
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
